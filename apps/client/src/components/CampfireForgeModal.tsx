@@ -30,12 +30,25 @@ export function CampfireForgeModal({ snap }: { snap: RuntimeSnapshot }) {
               {estado.fragmentos.COMUN}
             </p>
           </div>
-          <button
-            onClick={() => gameRuntime.openModal('none')}
-            className="px-3 py-1.5 rounded-lg bg-stone-800 hover:bg-stone-700 border border-[#8c6a43]/60 text-xs font-bold"
-          >
-            Cerrar
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              disabled={estado.hp >= estado.maxHp}
+              onClick={() => {
+                sfx.codexPickup();
+                gameRuntime.dispatch({ type: 'CURAR_JUGADOR', cantidad: estado.maxHp });
+                gameRuntime.showToast('¡Descansaste en la Hoguera! Vida restaurada al máximo.', 'green');
+              }}
+              className="px-3 py-1.5 rounded-lg bg-emerald-800/80 hover:bg-emerald-700 disabled:opacity-40 disabled:cursor-not-allowed border border-emerald-400/50 text-xs font-bold text-emerald-100"
+            >
+              ❤️ Descansar en la Hoguera ({estado.hp >= estado.maxHp ? 'Vida llena' : 'Curar 100%'})
+            </button>
+            <button
+              onClick={() => gameRuntime.openModal('none')}
+              className="px-3 py-1.5 rounded-lg bg-stone-800 hover:bg-stone-700 border border-[#8c6a43]/60 text-xs font-bold"
+            >
+              Cerrar
+            </button>
+          </div>
         </div>
 
         <div className="p-5 overflow-y-auto flex flex-col gap-5">
