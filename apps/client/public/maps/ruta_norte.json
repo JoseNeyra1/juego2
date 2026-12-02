@@ -1,0 +1,246 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Sendero del Morro (Ruta Norte)"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Combate de acción pura y primer Códice del Sector"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 200,
+          "y": 405,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 470,
+          "y": 325,
+          "width": 220,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "plat_4",
+          "type": "platform",
+          "x": 740,
+          "y": 250,
+          "width": 180,
+          "height": 20
+        },
+        {
+          "id": 4,
+          "name": "back_hub_n",
+          "type": "door",
+          "x": 65,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "hub_hoguera"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 870
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "← Hoguera"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "to_sala_a",
+          "type": "door",
+          "x": 930,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "sala_a"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 95
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Sala A (Antorchas) →"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "rn_1",
+          "type": "enemy",
+          "x": 360,
+          "y": 470,
+          "width": 44,
+          "height": 48,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "MELEE"
+            },
+            {
+              "name": "patrolMinX",
+              "type": "int",
+              "value": 210
+            },
+            {
+              "name": "patrolMaxX",
+              "type": "int",
+              "value": 560
+            },
+            {
+              "name": "hp",
+              "type": "int",
+              "value": 70
+            },
+            {
+              "name": "gold",
+              "type": "int",
+              "value": 35
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "rn_2",
+          "type": "enemy",
+          "x": 590,
+          "y": 290,
+          "width": 44,
+          "height": 48,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "RANGED"
+            },
+            {
+              "name": "patrolMinX",
+              "type": "int",
+              "value": 495
+            },
+            {
+              "name": "patrolMaxX",
+              "type": "int",
+              "value": 665
+            },
+            {
+              "name": "hp",
+              "type": "int",
+              "value": 65
+            },
+            {
+              "name": "gold",
+              "type": "int",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "rn_vase_1",
+          "type": "destructible",
+          "x": 250,
+          "y": 498,
+          "width": 30,
+          "height": 36,
+          "properties": [
+            {
+              "name": "drop",
+              "type": "string",
+              "value": "GOLD"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "rn_vase_2",
+          "type": "destructible",
+          "x": 640,
+          "y": 498,
+          "width": 30,
+          "height": 36,
+          "properties": [
+            {
+              "name": "drop",
+              "type": "string",
+              "value": "HEAL"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "codice_SECTOR_0",
+          "type": "codice",
+          "x": 830,
+          "y": 228,
+          "width": 38,
+          "height": 48
+        }
+      ]
+    }
+  ]
+}

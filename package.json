@@ -1,0 +1,24 @@
+{
+  "name": "codice-metroidvania-monorepo",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:packages": "npm.cmd run build --workspace=@juego/shared && npm.cmd run build --workspace=@juego/session && npm.cmd run build --workspace=@juego/domain",
+    "build": "npm.cmd run build:packages && npm.cmd run build --workspace=@juego/server && npm.cmd run build --workspace=@juego/client",
+    "test": "vitest run",
+    "dev:server": "npm.cmd run dev --workspace=@juego/server",
+    "dev:client": "npm.cmd run dev --workspace=@juego/client",
+    "dev": "concurrently -n server,client -c cyan,yellow \"npm.cmd run dev:server\" \"npm.cmd run dev:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "jimp": "^2.2.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.9"
+  }
+}

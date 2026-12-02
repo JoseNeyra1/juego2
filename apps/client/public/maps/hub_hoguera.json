@@ -1,0 +1,187 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Campamento de la Hoguera"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Forja equipamiento [E], consulta al Cronista o explora los caminos"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 150,
+          "y": 400,
+          "width": 180,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 670,
+          "y": 400,
+          "width": 180,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "plat_4",
+          "type": "platform",
+          "x": 400,
+          "y": 300,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 4,
+          "name": "to_ruta_norte",
+          "type": "door",
+          "x": 930,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "ruta_norte"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 90
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Ruta Norte →"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "to_ruta_este",
+          "type": "door",
+          "x": 70,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "ruta_este"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 910
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "← Ruta Oeste"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "to_zona_final",
+          "type": "door",
+          "x": 500,
+          "y": 255,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "zona_final"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 110
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Atajo Zona Final ↑"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "campfire",
+          "type": "campfire",
+          "x": 500,
+          "y": 496,
+          "width": 48,
+          "height": 48
+        },
+        {
+          "id": 8,
+          "name": "npc_cronista",
+          "type": "npc_cronista",
+          "x": 375,
+          "y": 492,
+          "width": 38,
+          "height": 50
+        }
+      ]
+    }
+  ]
+}

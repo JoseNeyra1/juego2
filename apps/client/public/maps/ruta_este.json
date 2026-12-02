@@ -1,0 +1,318 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Desfiladero de la Breña (Ruta Oeste)"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Recoge el segundo Códice antes de entrar a las Salas B y C"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 580,
+          "y": 405,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 300,
+          "y": 325,
+          "width": 220,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "plat_4",
+          "type": "platform",
+          "x": 80,
+          "y": 255,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 4,
+          "name": "back_hub_e",
+          "type": "door",
+          "x": 935,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "hub_hoguera"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 130
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Hoguera →"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "to_sala_b",
+          "type": "door",
+          "x": 160,
+          "y": 210,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "sala_b"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 90
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Sala B (Secuencia) ↑"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "to_sala_c",
+          "type": "door",
+          "x": 65,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "sala_c"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 905
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "← Sala C (Pares)"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "to_zf_desde_oeste",
+          "type": "door",
+          "x": 410,
+          "y": 280,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "zona_final"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 110
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Zona Final ↑"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "re_1",
+          "type": "enemy",
+          "x": 520,
+          "y": 470,
+          "width": 44,
+          "height": 48,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "MELEE"
+            },
+            {
+              "name": "patrolMinX",
+              "type": "int",
+              "value": 280
+            },
+            {
+              "name": "patrolMaxX",
+              "type": "int",
+              "value": 740
+            },
+            {
+              "name": "hp",
+              "type": "int",
+              "value": 85
+            },
+            {
+              "name": "gold",
+              "type": "int",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "re_2",
+          "type": "enemy",
+          "x": 410,
+          "y": 290,
+          "width": 44,
+          "height": 48,
+          "properties": [
+            {
+              "name": "kind",
+              "type": "string",
+              "value": "RANGED"
+            },
+            {
+              "name": "patrolMinX",
+              "type": "int",
+              "value": 320
+            },
+            {
+              "name": "patrolMaxX",
+              "type": "int",
+              "value": 500
+            },
+            {
+              "name": "hp",
+              "type": "int",
+              "value": 70
+            },
+            {
+              "name": "gold",
+              "type": "int",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "re_vase_1",
+          "type": "destructible",
+          "x": 760,
+          "y": 498,
+          "width": 30,
+          "height": 36,
+          "properties": [
+            {
+              "name": "drop",
+              "type": "string",
+              "value": "GOLD"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "re_vase_2",
+          "type": "destructible",
+          "x": 240,
+          "y": 498,
+          "width": 30,
+          "height": 36,
+          "properties": [
+            {
+              "name": "drop",
+              "type": "string",
+              "value": "HEAL"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "codice_SECTOR_1",
+          "type": "codice",
+          "x": 180,
+          "y": 233,
+          "width": 38,
+          "height": 48
+        }
+      ]
+    }
+  ]
+}

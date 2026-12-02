@@ -1,0 +1,133 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Antecámara del Jefe (Zona Final)"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Recoge el Códice Único del Jefe antes de cruzar el umbral"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 250,
+          "y": 410,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 550,
+          "y": 335,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "back_hub_zf",
+          "type": "door",
+          "x": 65,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "hub_hoguera"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 500
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 265
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "← Hoguera"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "enter_boss",
+          "type": "door",
+          "x": 925,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "arena_jefe"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 140
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 465
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "Combate Jefe →"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "codice_JEFE",
+          "type": "codice",
+          "x": 650,
+          "y": 313,
+          "width": 38,
+          "height": 48
+        }
+      ]
+    }
+  ]
+}

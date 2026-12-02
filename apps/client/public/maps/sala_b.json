@@ -1,0 +1,106 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Sala B — Galería Cronológica"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Activa las estatuas en estricto orden [E] y valida con la palanca"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 125,
+          "y": 405,
+          "width": 150,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 325,
+          "y": 340,
+          "width": 150,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "plat_4",
+          "type": "platform",
+          "x": 525,
+          "y": 340,
+          "width": 150,
+          "height": 20
+        },
+        {
+          "id": 4,
+          "name": "plat_5",
+          "type": "platform",
+          "x": 725,
+          "y": 405,
+          "width": 150,
+          "height": 20
+        },
+        {
+          "id": 5,
+          "name": "back_re_b",
+          "type": "door",
+          "x": 65,
+          "y": 465,
+          "width": 48,
+          "height": 74,
+          "properties": [
+            {
+              "name": "targetRoom",
+              "type": "string",
+              "value": "ruta_este"
+            },
+            {
+              "name": "spawnX",
+              "type": "int",
+              "value": 180
+            },
+            {
+              "name": "spawnY",
+              "type": "int",
+              "value": 225
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "value": "← Ruta Oeste"
+            },
+            {
+              "name": "isBossGate",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

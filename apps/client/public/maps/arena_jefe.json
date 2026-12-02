@@ -1,0 +1,61 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.0",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 42,
+  "height": 24,
+  "tilewidth": 24,
+  "tileheight": 24,
+  "properties": [
+    {
+      "name": "titulo",
+      "type": "string",
+      "value": "Arena del Guardián"
+    },
+    {
+      "name": "subtitulo",
+      "type": "string",
+      "value": "Bloquea proyectiles [K], rompe umbrales en minijuegos y remata en Vulnerable"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "world",
+      "type": "objectgroup",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "plat_2",
+          "type": "platform",
+          "x": 125,
+          "y": 390,
+          "width": 190,
+          "height": 20
+        },
+        {
+          "id": 2,
+          "name": "plat_3",
+          "type": "platform",
+          "x": 400,
+          "y": 305,
+          "width": 200,
+          "height": 20
+        },
+        {
+          "id": 3,
+          "name": "plat_4",
+          "type": "platform",
+          "x": 685,
+          "y": 390,
+          "width": 190,
+          "height": 20
+        }
+      ]
+    }
+  ]
+}
